@@ -23,6 +23,7 @@ import maxLi from "../public/imgs/headshots/pioneer/max-li.jpg";
 import jacobKim from "../public/imgs/headshots/pioneer/jacob-kim.jpg";
 import henryLee from "../public/imgs/headshots/pioneer/henry-lee.jpg";
 import yusefAziz from "../public/imgs/headshots/pioneer/yusef-aziz.jpg";
+import harryLiu from "../public/imgs/headshots/pioneer/harry-liu.jpg";
 import aidanSemple from "../public/imgs/headshots/pioneer/aidan-semple.jpg";
 import alexandreBombardier from "../public/imgs/headshots/pioneer/alexandre-bombardier.jpg";
 import danielShao from "../public/imgs/headshots/pioneer/daniel-shao.jpg";
@@ -34,6 +35,7 @@ import reneeXu from "../public/imgs/headshots/pioneer/renee-xu.jpg";
 import julieYang from "../public/imgs/headshots/pioneer/julie-yang.jpg";
 import shivamKhatri from "../public/imgs/headshots/pioneer/shivam-khatri.jpg";
 import victorYu from "../public/imgs/headshots/pioneer/victor-yu.jpg";
+import lucasLee from "../public/imgs/headshots/pioneer/lucas-lee.jpg";
 import farhaanKhan from "../public/imgs/headshots/pioneer/farhaan-khan.jpg";
 import lawrenceZou from "../public/imgs/headshots/pioneer/lawrence-zou.jpg";
 import danielZhang from "../public/imgs/headshots/pioneer/daniel-zhang.jpg";
@@ -78,7 +80,6 @@ export const PIONEER_LEADS: MemberCardProps[] = [
     member("Ramy", "Wahib", "ML Co-Lead", ramyWahib, "ramywahib"),
     member("Emily", "Jing", "ML Co-Lead", emilyJing, "emily-jing"),
     member("Joanna", "Chen", "Product Lead", joannaChen, "joannach3n"),
-    member("Rijul", "Chaddha", "ML Senior Engineer", rijulChaddha, "rijulchaddha"),
 ];
 
 export const PIONEER_SUBTEAMS: { name: string; members: MemberCardProps[] }[] =
@@ -96,6 +97,7 @@ export const PIONEER_SUBTEAMS: { name: string; members: MemberCardProps[] }[] =
                 member("Jacob", "Kim", "Mechanical", jacobKim, "jacob-kim08"),
                 member("Henry", "Lee", "Mechanical", henryLee, "henry-lee-a4271a279"),
                 member("Yusef", "Aziz", "Mechanical", yusefAziz, "yusef-aziz"),
+                member("Harry", "Liu", "Mechatronics Co-op", harryLiu, "harry-yuchen-liu"),
             ],
         },
         {
@@ -118,11 +120,13 @@ export const PIONEER_SUBTEAMS: { name: string; members: MemberCardProps[] }[] =
                 member("Julie", "Yang", "Firmware", julieYang, "julie-y"),
                 member("Shivam", "Khatri", "Firmware", shivamKhatri, "khatri-shivam"),
                 member("Victor", "Yu", "Firmware", victorYu, "victoryu038"),
+                member("Lucas", "Lee", "Firmware + Controls Co-op", lucasLee, "lnhlee"),
             ],
         },
         {
             name: "Machine Learning & Simulation",
             members: [
+                member("Rijul", "Chaddha", "ML Senior Engineer", rijulChaddha, "rijulchaddha"),
                 member("Farhaan", "Khan", "ML Senior Member", farhaanKhan, "farhaan-k"),
                 member("Lawrence", "Zou", "ML + Sim", lawrenceZou, "lawrence-zou8"),
                 member("Daniel", "Zhang", "Locomotion RL", danielZhang, "yuxu-z"),
