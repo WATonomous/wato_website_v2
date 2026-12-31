@@ -3,10 +3,10 @@ import Image from "next/image";
 import ContentPane from "../../components/ContentPane";
 import Hero from "../../components/Hero";
 import CTASection from "../../components/CTASection";
-import MemberCard from "../../components/MemberCard";
+import TeamRoster from "../../components/TeamRoster";
 import { SponsorCardProps } from "../../components/Sponsor/SponsorCard";
 
-import { PIONEER_LEADS, PIONEER_SUBTEAMS } from "../../lib/pioneerTeam";
+import { PIONEER_TERMS } from "../../lib/pioneerTeam";
 
 import heroImg from "../../public/imgs/projects/humanoid/humanoid_hero.jpg";
 import imgpane01 from "../../public/imgs/projects/humanoid/dual_arm_hero.png";
@@ -51,7 +51,7 @@ const RL_VIDEO_TITLE = "In-Hand Manipulation, Learned with RL";
 const RL_VIDEO_SUBTITLE = "PPO Policy, Cube Reorientation Task";
 const RL_VIDEO_CONTENT = `Our Isaac Lab policy learns to reorient a cube toward commanded goal poses using only the 16 actuated joints of the hand, no external fixturing or resets between attempts.`;
 
-const TEAM_TITLE = "F26 Term Members";
+const TEAM_TITLE = "Meet the Team";
 
 const SPONSORS_TITLE = "Our Sponsors";
 const SPONSORS_SUBTITLE = "The Partners Helping Build Pioneer";
@@ -184,26 +184,10 @@ const Humanoid = () => {
 
       <div className="relative flex flex-col items-center bg-black bg-opacity-90 py-32 lg:bg-opacity-80">
         <div className="relative z-10 flex w-full max-w-[95rem] flex-col items-center px-8 text-center text-white md:px-16 lg:w-[85vw] lg:px-0">
-          <div className="mb-8 text-3xl font-black lg:text-4xl">
+          <div className="mb-6 text-3xl font-black lg:text-4xl">
             {TEAM_TITLE}&nbsp;<span className="text-wato-teal">{"//"}</span>
           </div>
-          <div className="grid w-full max-w-5xl grid-cols-2 gap-4 lg:grid-cols-4">
-            {PIONEER_LEADS.map((member) => (
-              <MemberCard key={`${member.firstName} ${member.lastName}`} {...member} />
-            ))}
-          </div>
-          {PIONEER_SUBTEAMS.map((subteam) => (
-            <div key={subteam.name} className="mt-16 w-full max-w-7xl">
-              <h3 className="mb-6 text-xl font-bold text-wato-teal lg:text-2xl">{subteam.name}</h3>
-              <div className="flex flex-wrap justify-center gap-2 lg:gap-4">
-                {subteam.members.map((member) => (
-                  <div key={`${member.firstName} ${member.lastName}`} className="w-[calc(50%-0.25rem)] lg:w-48">
-                    <MemberCard {...member} />
-                  </div>
-                ))}
-              </div>
-            </div>
-          ))}
+          <TeamRoster terms={PIONEER_TERMS} />
         </div>
       </div>
 

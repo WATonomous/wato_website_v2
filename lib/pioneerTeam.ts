@@ -1,5 +1,6 @@
 import { StaticImageData } from "next/image";
 import { MemberCardProps } from "../components/MemberCard";
+import { TeamTerm } from "../components/TeamRoster";
 
 import pioneerAvatar from "../public/imgs/headshots/pioneer-avatar.png";
 import wilsonCheng from "../public/imgs/headshots/Wilson_Cheng - Wilson Cheng.jpeg";
@@ -69,7 +70,7 @@ const member = (
     linkedin: linkedinId && `https://www.linkedin.com/in/${linkedinId}/`,
 });
 
-export const PIONEER_LEADS: MemberCardProps[] = [
+const F26_LEADS: MemberCardProps[] = [
     member("Wilson", "Cheng", "Co-Captain & Pioneer Director", wilsonCheng, "wilson-cheng-a3943a299"),
     member("Allen", "Abraham", "Perception Lead", allenAbraham, "allenabraham106"),
     member("Neil", "Ma", "Mechanical Co-Lead", neilMa, "neil-ma-983b4a275"),
@@ -82,7 +83,7 @@ export const PIONEER_LEADS: MemberCardProps[] = [
     member("Joanna", "Chen", "Product Lead", joannaChen, "joannach3n"),
 ];
 
-export const PIONEER_SUBTEAMS: { name: string; members: MemberCardProps[] }[] =
+const F26_SUBTEAMS: TeamTerm["subteams"] =
     [
         {
             name: "Mechanical",
@@ -151,3 +152,9 @@ export const PIONEER_SUBTEAMS: { name: string; members: MemberCardProps[] }[] =
             ],
         },
     ];
+
+// Newest term first: the first entry is what the page shows by default. To add
+// a term, define its leads and subteams above and list it here.
+export const PIONEER_TERMS: TeamTerm[] = [
+    { label: "Fall 2026", leads: F26_LEADS, subteams: F26_SUBTEAMS },
+];
