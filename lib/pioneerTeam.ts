@@ -79,7 +79,6 @@ const F26_LEADS: MemberCardProps[] = [
     member("Navkaran", "Handa", "Electrical Lead", navkaranHanda, "navkaran-handa"),
     member("Sardor", "Mirkomilov", "Firmware Lead", sardorMirkomilov, "sardormirkomilov"),
     member("Ramy", "Wahib", "ML Co-Lead", ramyWahib, "ramywahib"),
-    member("Emily", "Jing", "ML Co-Lead", emilyJing, "emily-jing"),
     member("Joanna", "Chen", "Product Lead", joannaChen, "joannach3n"),
 ];
 
@@ -132,6 +131,7 @@ const F26_SUBTEAMS: TeamTerm["subteams"] =
                 member("Lawrence", "Zou", "ML + Sim", lawrenceZou, "lawrence-zou8"),
                 member("Daniel", "Zhang", "Locomotion RL", danielZhang, "yuxu-z"),
                 member("Abbas", "Syed", "Perception + ML", abbasSyed, "zabbassyed"),
+                member("Emily", "Jing", "ML", emilyJing, "emily-jing"),
                 member("Max", "Yuan", "ML", maxYuan, "max-yuan-a0b34b36b"),
                 member("Aydan", "Ling", "ML", aydanLing, "aydan-ling"),
                 member("Mark", "Ma", "ML", pioneerAvatar, "markma04"),
