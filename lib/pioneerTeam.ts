@@ -9,7 +9,6 @@ import ryanWang from "../public/imgs/headshots/pioneer/ryan-wang.jpg";
 import ianKwong from "../public/imgs/headshots/pioneer/ian-kwong.jpg";
 import navkaranHanda from "../public/imgs/headshots/pioneer/navkaran-handa.jpg";
 import sardorMirkomilov from "../public/imgs/headshots/pioneer/sardor-mirkomilov.jpg";
-import muhammadFarooqi from "../public/imgs/headshots/Muhammad_Farooqi - Muhammad Farooqi.jpeg";
 import ramyWahib from "../public/imgs/headshots/pioneer/ramy-wahib.jpg";
 import emilyJing from "../public/imgs/headshots/pioneer/emily-jing.jpg";
 import joannaChen from "../public/imgs/headshots/pioneer/joanna-chen.jpg";
@@ -76,11 +75,10 @@ export const PIONEER_LEADS: MemberCardProps[] = [
     member("Ian", "Kwong", "Mechanical Co-Lead", ianKwong, "ikwong"),
     member("Navkaran", "Handa", "Electrical Lead", navkaranHanda, "navkaran-handa"),
     member("Sardor", "Mirkomilov", "Firmware Lead", sardorMirkomilov, "sardormirkomilov"),
-    member("Muhammad", "Farooqi", "Software Lead", muhammadFarooqi, "muhfarooqi"),
     member("Ramy", "Wahib", "ML Co-Lead", ramyWahib, "ramywahib"),
     member("Emily", "Jing", "ML Co-Lead", emilyJing, "emily-jing"),
     member("Joanna", "Chen", "Product Lead", joannaChen, "joannach3n"),
-    member("Rijul", "Chaddha", "Senior Engineer", rijulChaddha, "rijulchaddha"),
+    member("Rijul", "Chaddha", "ML Senior Engineer", rijulChaddha, "rijulchaddha"),
 ];
 
 export const PIONEER_SUBTEAMS: { name: string; members: MemberCardProps[] }[] =
