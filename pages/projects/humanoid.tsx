@@ -3,11 +3,10 @@ import Image from "next/image";
 import ContentPane from "../../components/ContentPane";
 import Hero from "../../components/Hero";
 import CTASection from "../../components/CTASection";
-import MemberCard, { MemberCardProps } from "../../components/MemberCard";
+import MemberCard from "../../components/MemberCard";
 import { SponsorCardProps } from "../../components/Sponsor/SponsorCard";
 
-import wilson from "../../public/imgs/headshots/Wilson_Cheng - Wilson Cheng.jpeg";
-import allen from "../../public/imgs/headshots/Allen_Abraham - Allen Abraham.jpeg";
+import { PIONEER_LEADS, PIONEER_SUBTEAMS } from "../../lib/pioneerTeam";
 
 import heroImg from "../../public/imgs/projects/humanoid/humanoid_hero.jpg";
 import imgpane01 from "../../public/imgs/projects/humanoid/dual_arm_hero.png";
@@ -24,7 +23,7 @@ import handImg04 from "../../public/imgs/projects/humanoid/hand_22dof_4.jpg";
 import fabworks from "../../public/imgs/sponsors/fabworks.png";
 import cubemars from "../../public/imgs/sponsors/cubemars.png";
 
-const PAGE_TITLE = "Humanoid Autonomy";
+const PAGE_TITLE = "Pioneer";
 const HERO_TEXT = "Building UWaterloo's first humanoid robot, Pioneer: a 14 DOF bimanual arm, 22 DOF hand, and 12 DOF leg, fully custom and built in-house from mechanical design to autonomy stack, bringing human-like mobility and dexterity to real-world environments.";
 const DOCS_LINK = "https://watonomous.github.io/humanoid-docs/index.html";
 
@@ -53,22 +52,6 @@ const RL_VIDEO_SUBTITLE = "PPO Policy, Cube Reorientation Task";
 const RL_VIDEO_CONTENT = `Our Isaac Lab policy learns to reorient a cube toward commanded goal poses using only the 16 actuated joints of the hand, no external fixturing or resets between attempts.`;
 
 const TEAM_TITLE = "F26 Term Members";
-const TEAM_MEMBERS: MemberCardProps[] = [
-  {
-    imageSrc: wilson,
-    firstName: "Wilson",
-    lastName: "Cheng",
-    description: "",
-    position: "Co-Captain & Humanoid Director",
-  },
-  {
-    imageSrc: allen,
-    firstName: "Allen",
-    lastName: "Abraham",
-    description: "",
-    position: "Humanoid Perception Lead",
-  },
-];
 
 const SPONSORS_TITLE = "Our Sponsors";
 const SPONSORS_SUBTITLE = "The Partners Helping Build Pioneer";
@@ -204,18 +187,23 @@ const Humanoid = () => {
           <div className="mb-8 text-3xl font-black lg:text-4xl">
             {TEAM_TITLE}&nbsp;<span className="text-wato-teal">{"//"}</span>
           </div>
-          <div className="grid w-full max-w-md grid-cols-2 gap-4">
-            {TEAM_MEMBERS.map((member, id) => (
-              <MemberCard
-                key={id}
-                imageSrc={member.imageSrc}
-                firstName={member.firstName}
-                lastName={member.lastName}
-                description={member.description}
-                position={member.position}
-              />
+          <div className="grid w-full max-w-5xl grid-cols-2 gap-4 lg:grid-cols-4">
+            {PIONEER_LEADS.map((member) => (
+              <MemberCard key={`${member.firstName} ${member.lastName}`} {...member} />
             ))}
           </div>
+          {PIONEER_SUBTEAMS.map((subteam) => (
+            <div key={subteam.name} className="mt-16 w-full max-w-7xl">
+              <h3 className="mb-6 text-xl font-bold text-wato-teal lg:text-2xl">{subteam.name}</h3>
+              <div className="flex flex-wrap justify-center gap-2 lg:gap-4">
+                {subteam.members.map((member) => (
+                  <div key={`${member.firstName} ${member.lastName}`} className="w-[calc(50%-0.25rem)] lg:w-48">
+                    <MemberCard {...member} />
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
       </div>
 

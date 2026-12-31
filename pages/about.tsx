@@ -54,7 +54,7 @@ const MemberData = [
         firstName: "Wilson",
         lastName: "Cheng",
         description: "",
-        position: "Co-Captain & Humanoid Director",
+        position: "Co-Captain & Pioneer Director",
     },
     {
         imageSrc: lucas,
@@ -75,21 +75,21 @@ const MemberData = [
         firstName: "Neil",
         lastName: "Ma",
         description: "",
-        position: "Humanoid Mechanical Lead",
+        position: "Pioneer Mechanical Co-Lead",
     },
     {
         imageSrc: muhammad,
         firstName: "Muhammad",
         lastName: "Farooqi",
         description: "",
-        position: "Humanoid Software Lead",
+        position: "Pioneer Software Lead",
     },
     {
         imageSrc: allen,
         firstName: "Allen",
         lastName: "Abraham",
         description: "",
-        position: "Humanoid Perception Lead",
+        position: "Pioneer Perception Lead",
     },
     {
         imageSrc: kishore,

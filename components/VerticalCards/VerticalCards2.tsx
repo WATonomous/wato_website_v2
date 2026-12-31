@@ -15,7 +15,7 @@ const CardData = [
         icon: Car,
     },
     {
-        title: "Humanoid Autonomy",
+        title: "Pioneer",
         blurb: "A joint initiative building humanoids learning from VR teleoperation.",
         body: "WATonomous has a rich history of outputting cutting-edge research in AI and Robotics. We've pulished papers to IEEE conferences such as ICRA, IEEE-IV, IEEE-T-ITS, IEEE-T-CYB, and IEEE-JAS. All WATonomous research papers were written by undergraduates!",
         image: img01,

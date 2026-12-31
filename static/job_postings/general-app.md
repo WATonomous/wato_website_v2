@@ -20,7 +20,7 @@ Currently, WATonomous is focused on the following projects:
 - **Eve Autonomy:** This is our historically core initiative focusing on building an Autonomous Vehicle.
 - **Micro Autonomy:** A competition-driven initiative pursuing international competitions such as F1Tenth. This team also supports other design teams with their edge-computing platforms, such as drones.
 - **Rover Autonomy:** A competition-and-project driven initiative building indoor robots and mars rovers in conjunction with University of Waterloo Rover Team (UWRT).
-- **Humanoid Autonomy:** A joint initiative with University of Waterloo Reality Labs building a Tele-operated Humanoid Robot.
+- **Pioneer:** A joint initiative with University of Waterloo Reality Labs building a Tele-operated Humanoid Robot.
 
 Each project has its own flavour of Robotics, and we highly encourage members of WATonomous to switch between these initiatives to get a broader sense of perspective.
 

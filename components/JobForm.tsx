@@ -263,7 +263,7 @@ const JobForm = ({ id }: JobFormProps) => {
                         title={titles[11]}
                         options={[
                             "EVE",
-                            "Humanoid",
+                            "Pioneer",
                             "Rover",
                             "Micro Autonomy",
                             "Mate Rov",

@@ -56,7 +56,7 @@ You'll manage projects across our initiatives including:
 - **Eve Autonomy:** Autonomous vehicle development milestones
 - **Micro Autonomy:** F1Tenth competition preparations and results
 - **Rover Autonomy:** Indoor robotics and mars rover demonstrations
-- **Humanoid Autonomy:** Teleoperated humanoid robot showcases
+- **Pioneer:** Teleoperated humanoid robot showcases
 - **Special Events:** Hackathons, workshops, and recruitment drives
 
 ## Marketing Integration
