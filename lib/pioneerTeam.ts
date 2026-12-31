@@ -27,6 +27,7 @@ import yusefAziz from "../public/imgs/headshots/pioneer/yusef-aziz.jpg";
 import harryLiu from "../public/imgs/headshots/pioneer/harry-liu.jpg";
 import aidanSemple from "../public/imgs/headshots/pioneer/aidan-semple.jpg";
 import alexandreBombardier from "../public/imgs/headshots/pioneer/alexandre-bombardier.jpg";
+import carterSim from "../public/imgs/headshots/pioneer/carter-sim.jpg";
 import danielShao from "../public/imgs/headshots/pioneer/daniel-shao.jpg";
 import ianVanDenSteen from "../public/imgs/headshots/pioneer/ian-van-den-steen.jpg";
 import isabellaPhan from "../public/imgs/headshots/pioneer/isabella-phan.jpg";
@@ -105,7 +106,7 @@ const F26_SUBTEAMS: TeamTerm["subteams"] =
             members: [
                 member("Aidan", "Semple", "Electrical", aidanSemple, "aidan-semple-910691384"),
                 member("Alexandre", "Bombardier", "Electrical", alexandreBombardier, "alexandre-bombardier"),
-                member("Carter", "Sim", "Electrical", pioneerAvatar),
+                member("Carter", "Sim", "Electrical", carterSim, "simcarter601"),
                 member("Daniel", "Shao", "Electrical", danielShao, "daniel-shao-a12660371"),
                 member("Ian", "Van den Steen", "Electrical", ianVanDenSteen, "ianvds"),
                 member("Isabella", "Phan", "Electrical", isabellaPhan, "isabellaphan291206"),
