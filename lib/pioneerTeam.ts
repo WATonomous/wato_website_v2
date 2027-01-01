@@ -33,6 +33,7 @@ import ianVanDenSteen from "../public/imgs/headshots/pioneer/ian-van-den-steen.j
 import isabellaPhan from "../public/imgs/headshots/pioneer/isabella-phan.jpg";
 import matthewLee from "../public/imgs/headshots/pioneer/matthew-lee.jpg";
 import rayanShakeel from "../public/imgs/headshots/pioneer/rayan-shakeel.jpg";
+import luotongShi from "../public/imgs/headshots/pioneer/luotong-shi.jpg";
 import reneeXu from "../public/imgs/headshots/pioneer/renee-xu.jpg";
 import julieYang from "../public/imgs/headshots/pioneer/julie-yang.jpg";
 import shivamKhatri from "../public/imgs/headshots/pioneer/shivam-khatri.jpg";
@@ -112,6 +113,7 @@ const F26_SUBTEAMS: TeamTerm["subteams"] =
                 member("Isabella", "Phan", "Electrical", isabellaPhan, "isabellaphan291206"),
                 member("Matthew", "Lee", "Electrical", matthewLee, "jamesmatthewlee"),
                 member("Rayan", "Shakeel", "Electrical", rayanShakeel, "rayan-shak"),
+                member("Luotong", "Shi", "Electrical", luotongShi, "luotongshi"),
             ],
         },
         {
