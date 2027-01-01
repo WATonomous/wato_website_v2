@@ -185,10 +185,16 @@ const Humanoid = () => {
             </div>
             <div className="max-lg:py-8 max-lg:text-sm">{PANE6_CONTENT}</div>
           </div>
-          <div className="grid w-4/5 grid-cols-2 gap-4 self-center lg:w-[45%]">
-            <Image alt="CAD render of Pioneer's hips and legs" src={legCadImg} className="aspect-[3/4] w-full rounded-md bg-white object-contain" />
-            <Image alt="Pioneer laid out on the lab floor during assembly" src={legFloorImg} className="aspect-[3/4] w-full rounded-md object-cover" />
-            <Image alt="Team member assembling Pioneer's torso, with the legs attached" src={legAssemblyImg} className="col-span-2 w-full rounded-md" />
+          <div className="relative aspect-square w-full max-w-2xl self-center lg:w-[45%]">
+            <div className={`${COLLAGE_ITEM} right-0 top-[47%] z-10 w-[72%] rotate-1`}>
+              <Image alt="Team member assembling Pioneer's torso, with the legs attached" src={legAssemblyImg} sizes="(min-width: 1024px) 470px, 72vw" />
+            </div>
+            <div className={`${COLLAGE_ITEM} right-[4%] top-0 z-20 w-[45%] rotate-2`}>
+              <Image alt="Pioneer laid out on the lab floor during assembly" src={legFloorImg} sizes="(min-width: 1024px) 320px, 48vw" />
+            </div>
+            <div className={`${COLLAGE_ITEM} left-[3%] top-[6%] z-30 w-[42%] -rotate-3`}>
+              <Image alt="CAD render of Pioneer's hips and legs" src={legCadImg} sizes="(min-width: 1024px) 280px, 42vw" />
+            </div>
           </div>
         </div>
       </div>
