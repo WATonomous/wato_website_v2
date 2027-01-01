@@ -12,6 +12,11 @@ const byLastName = (a: MemberCardProps, b: MemberCardProps) =>
     a.lastName.localeCompare(b.lastName, "en") ||
     a.firstName.localeCompare(b.firstName, "en");
 
+const isSenior = ({ position }: MemberCardProps) => /\bSenior\b/.test(position);
+
+const bySeniorityThenLastName = (a: MemberCardProps, b: MemberCardProps) =>
+    Number(isSenior(b)) - Number(isSenior(a)) || byLastName(a, b);
+
 const MemberRow = ({ members }: { members: MemberCardProps[] }) => (
     <div className="flex flex-wrap justify-center gap-2 lg:gap-4">
         {members.map((member) => (
@@ -26,7 +31,8 @@ const MemberRow = ({ members }: { members: MemberCardProps[] }) => (
 );
 
 // Shows one term at a time, starting with the first entry in `terms`. Leads keep
-// the order they are listed in; subteams are sorted by last name.
+// the order they are listed in; subteams show senior members first, then everyone
+// else, each sorted by last name.
 const TeamRoster = ({ terms }: { terms: TeamTerm[] }) => {
     const [selected, setSelected] = useState(0);
     const term = terms[selected];
@@ -57,7 +63,7 @@ const TeamRoster = ({ terms }: { terms: TeamTerm[] }) => {
                     <h3 className="mb-6 text-xl font-bold text-wato-teal lg:text-2xl">
                         {name}
                     </h3>
-                    <MemberRow members={[...members].sort(byLastName)} />
+                    <MemberRow members={[...members].sort(bySeniorityThenLastName)} />
                 </div>
             ))}
         </div>
