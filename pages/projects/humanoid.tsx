@@ -34,10 +34,29 @@ const PROGRESS_TITLE = "Progress in Motion";
 const PROGRESS_SUBTITLE = "Build Highlights, Straight from the Lab";
 const PROGRESS_CONTENT = `A look at the platform coming together: hardware bring-up, actuator testing, and the humanoid taking shape one iteration at a time.`;
 
+// Overlapping collage: `position` places each photo within the collage, first
+// for phones and then, from `lg` up, for desktop.
 const PROGRESS_PHOTOS = [
-  { src: vrTeleopImg, alt: "Team member wearing a VR headset and using a laptop beside Pioneer's upper body" },
-  { src: armAssemblyImg, alt: "Two team members assembling one of Pioneer's arms" },
-  { src: benchTestingImg, alt: "Team members working around the dual-arm test stand" },
+  {
+    src: vrTeleopImg,
+    alt: "Team member wearing a VR headset and using a laptop beside Pioneer's upper body",
+    position: "left-0 top-0 z-10 w-[80%] -rotate-2 lg:left-[24%] lg:w-[42%] lg:rotate-1",
+  },
+  {
+    src: fullBodyImg,
+    alt: "Pioneer's full body, front view, in the workshop",
+    position: "right-0 top-[18%] z-20 w-[66%] rotate-2 lg:left-0 lg:right-auto lg:top-[10%] lg:w-[31%] lg:-rotate-2",
+  },
+  {
+    src: armAssemblyImg,
+    alt: "Two team members assembling one of Pioneer's arms",
+    position: "left-0 top-[57%] z-30 w-[72%] -rotate-2 lg:left-auto lg:right-0 lg:top-[22%] lg:z-20 lg:w-[40%] lg:rotate-2",
+  },
+  {
+    src: benchTestingImg,
+    alt: "Team members working around the dual-arm test stand",
+    position: "bottom-0 right-0 z-40 w-[72%] rotate-1 lg:left-[27%] lg:right-auto lg:z-30 lg:w-[40%] lg:-rotate-1",
+  },
 ];
 
 const PANE1_TITLE = "Toward End-to-End Autonomy";
@@ -107,34 +126,14 @@ const Humanoid = () => {
               {PROGRESS_SUBTITLE}
             </div>
             <p className="mb-8 max-w-3xl text-sm lg:text-base">{PROGRESS_CONTENT}</p>
-            <div className="grid w-full max-w-6xl grid-cols-2 gap-3 lg:grid-cols-3 lg:gap-4">
-              <div className="relative col-span-2 aspect-[3/4] lg:col-span-1 lg:row-span-2 lg:aspect-auto">
-                <Image
-                  alt="Pioneer's full body, front view, in the workshop"
-                  src={fullBodyImg}
-                  fill
-                  sizes="(min-width: 1024px) 400px, 100vw"
-                  className="rounded-md object-cover"
-                />
-              </div>
-              <video
-                controls
-                autoPlay
-                playsInline
-                muted
-                loop
-                className="aspect-[4/3] w-full rounded-md object-cover"
-              >
-                <source src="/imgs/projects/humanoid/humanoid_progress.mp4" type="video/mp4" />
-              </video>
-              {PROGRESS_PHOTOS.map(({ src, alt }) => (
-                <Image
+            <div className="relative mt-4 aspect-[100/233] w-full max-w-6xl lg:aspect-[100/57]">
+              {PROGRESS_PHOTOS.map(({ src, alt, position }) => (
+                <div
                   key={alt}
-                  alt={alt}
-                  src={src}
-                  sizes="(min-width: 1024px) 400px, 50vw"
-                  className="aspect-[4/3] w-full rounded-md object-cover"
-                />
+                  className={`absolute overflow-hidden rounded-md border-2 border-white/80 shadow-2xl shadow-black transition duration-300 hover:z-50 hover:rotate-0 hover:scale-105 ${position}`}
+                >
+                  <Image alt={alt} src={src} sizes="(min-width: 1024px) 500px, 80vw" />
+                </div>
               ))}
             </div>
           </div>
