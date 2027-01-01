@@ -30,7 +30,6 @@ import jadiha from "../public/imgs/headshots/Headshot - Jadiha Aruleswaran.jpg";
 import ken from "../public/imgs/headshots/headshot ken jiang.png";
 import wilson from "../public/imgs/headshots/Wilson_Cheng - Wilson Cheng.jpeg";
 import neil from "../public/imgs/headshots/Neil_Ma - Neil Ma.jpeg";
-import muhammad from "../public/imgs/headshots/Muhammad_Farooqi - Muhammad Farooqi.jpeg";
 import allen from "../public/imgs/headshots/Allen_Abraham - Allen Abraham.jpeg";
 import VerticalCards2 from "../components/VerticalCards/VerticalCards2";
 
@@ -54,7 +53,7 @@ const MemberData = [
         firstName: "Wilson",
         lastName: "Cheng",
         description: "",
-        position: "Co-Captain & Humanoid Director",
+        position: "Co-Captain & Pioneer Director",
     },
     {
         imageSrc: lucas,
@@ -75,21 +74,14 @@ const MemberData = [
         firstName: "Neil",
         lastName: "Ma",
         description: "",
-        position: "Humanoid Mechanical Lead",
-    },
-    {
-        imageSrc: muhammad,
-        firstName: "Muhammad",
-        lastName: "Farooqi",
-        description: "",
-        position: "Humanoid Software Lead",
+        position: "Pioneer Mechanical Co-Lead",
     },
     {
         imageSrc: allen,
         firstName: "Allen",
         lastName: "Abraham",
         description: "",
-        position: "Humanoid Perception Lead",
+        position: "Pioneer Perception Lead",
     },
     {
         imageSrc: kishore,

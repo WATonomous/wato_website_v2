@@ -21,7 +21,7 @@ Co-Captains work in pairs to provide balanced leadership, ensuring continuity an
 As a Team Co-Captain at WATonomous, you will:
 
 - **Strategic Leadership:** Provide strategic vision for the entire organization and set long-term goals
-- **Inter-Project Coordination:** Facilitate collaboration and resource sharing between Eve, Micro, Rover, and Humanoid autonomy projects
+- **Inter-Project Coordination:** Facilitate collaboration and resource sharing between Eve, Micro, Rover, and Pioneer autonomy projects
 - **Organizational Cohesion:** Ensure all divisions work together effectively toward common objectives
 - **Director Management:** Facilitate communication across project directors and administrative leads
 - **High-Level Planning:** Oversee strategic planning, major decision-making, and organizational direction

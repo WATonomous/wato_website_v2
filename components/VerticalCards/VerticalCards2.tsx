@@ -2,8 +2,9 @@
 
 import { useState } from "react";
 import Card from "./Card";
+import PioneerIcon from "../PioneerIcon";
 import img01 from "../../public/imgs/img1.jpg";
-import { Car, Zap, Orbit, Bot } from "lucide-react";
+import { Car, Zap, Orbit } from "lucide-react";
 
 const CardData = [
     {
@@ -15,12 +16,12 @@ const CardData = [
         icon: Car,
     },
     {
-        title: "Humanoid Autonomy",
+        title: "Pioneer",
         blurb: "A joint initiative building humanoids learning from VR teleoperation.",
         body: "WATonomous has a rich history of outputting cutting-edge research in AI and Robotics. We've pulished papers to IEEE conferences such as ICRA, IEEE-IV, IEEE-T-ITS, IEEE-T-CYB, and IEEE-JAS. All WATonomous research papers were written by undergraduates!",
         image: img01,
         src: "/projects/humanoid",
-        icon: Bot,
+        icon: PioneerIcon,
     },
     {
         title: "Micro Autonomy",

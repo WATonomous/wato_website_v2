@@ -8,8 +8,9 @@ import Image from "next/image";
 
 import WatoLogo from "../../public/imgs/watonomous.png";
 import NavbarFolder from "./NavbarFolder";
+import PioneerIcon from "../PioneerIcon";
 
-import { Car, Zap, Orbit, Bot, BookOpen, CloudLightning, ChevronDown } from "lucide-react";
+import { Car, Zap, Orbit, BookOpen, CloudLightning, ChevronDown } from "lucide-react";
 interface NavBarProps {
     toggleModal(): any;
     dark?: boolean;
@@ -80,8 +81,8 @@ const Navbar = ({ toggleModal, dark }: NavBarProps) => {
                                 toggle={closeMobile}
                             >
                                 <div className="flex items-center gap-1">
-                                    <Bot size={16} />
-                                    <span className="lg:hidden">PROJECTS - </span>HUMANOID
+                                    <PioneerIcon size={16} />
+                                    <span className="lg:hidden">PROJECTS - </span>PIONEER
                                 </div>
                             </NavbarItem>
                             <NavbarItem
@@ -146,8 +147,8 @@ const Navbar = ({ toggleModal, dark }: NavBarProps) => {
                                 newTab
                             >
                                 <div className="flex items-center gap-1">
-                                    <Bot size={20} />
-                                    <span className="lg:hidden">EXTERNAL - </span>Humanoid Docs
+                                    <PioneerIcon size={16} />
+                                    <span className="lg:hidden">EXTERNAL - </span>Pioneer Docs
                                 </div>
                             </NavbarItem>
                         </NavbarFolder>
