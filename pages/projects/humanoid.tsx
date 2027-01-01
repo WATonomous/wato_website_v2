@@ -35,6 +35,10 @@ const PROGRESS_TITLE = "Progress in Motion";
 const PROGRESS_SUBTITLE = "Build Highlights, Straight from the Lab";
 const PROGRESS_CONTENT = `A look at the platform coming together: hardware bring-up, actuator testing, and the humanoid taking shape one iteration at a time.`;
 
+// Shared look of every photo in an overlapping collage.
+const COLLAGE_ITEM =
+  "absolute overflow-hidden rounded-md border-2 border-white/80 shadow-2xl shadow-black transition duration-300 hover:z-50 hover:rotate-0 hover:scale-105";
+
 // Overlapping collage: `position` places each photo within the collage, first
 // for phones and then, from `lg` up, for desktop.
 const PROGRESS_PHOTOS = [
@@ -131,7 +135,7 @@ const Humanoid = () => {
               {PROGRESS_PHOTOS.map(({ src, alt, position }) => (
                 <div
                   key={alt}
-                  className={`absolute overflow-hidden rounded-md border-2 border-white/80 shadow-2xl shadow-black transition duration-300 hover:z-50 hover:rotate-0 hover:scale-105 ${position}`}
+                  className={`${COLLAGE_ITEM} ${position}`}
                 >
                   <Image alt={alt} src={src} sizes="(min-width: 1024px) 500px, 80vw" />
                 </div>
@@ -200,20 +204,28 @@ const Humanoid = () => {
             </div>
             <div className="max-lg:py-8 max-lg:text-sm">{PANE4_CONTENT}</div>
           </div>
-          <div className="grid w-4/5 grid-cols-2 gap-4 self-center lg:w-[45%]">
-            <Image alt="Three team members holding one of Pioneer's arms" src={teamArmImg} className="col-span-2 w-full rounded-md" />
-            <Image alt="Handheld UMI gripper with a Quest controller mounted on it" src={umiGripperImg} className="aspect-square w-full rounded-md object-cover" />
-            <video
-              autoPlay
-              playsInline
-              muted
-              loop
-              aria-label="Pioneer's arms being teleoperated in simulation to put blocks in a drawer"
-              className="aspect-square w-full rounded-md object-cover"
-            >
-              <source src="/imgs/projects/humanoid/teleop_drawer_stow.mp4" type="video/mp4" />
-            </video>
-            <Image alt="Pioneer's arms folding a pair of pants in simulation, from two camera angles" src={clothFoldingImg} className="col-span-2 w-full rounded-md" />
+          <div className="relative aspect-square w-full max-w-2xl self-center lg:w-[45%]">
+            <div className={`${COLLAGE_ITEM} left-0 top-0 z-10 w-[74%] -rotate-2`}>
+              <Image alt="Three team members holding one of Pioneer's arms" src={teamArmImg} sizes="(min-width: 1024px) 480px, 75vw" />
+            </div>
+            <div className={`${COLLAGE_ITEM} right-0 top-[19%] z-20 w-[38%] rotate-3`}>
+              <Image alt="Handheld UMI gripper with a Quest controller mounted on it" src={umiGripperImg} sizes="(min-width: 1024px) 250px, 40vw" />
+            </div>
+            <div className={`${COLLAGE_ITEM} left-[3%] top-[50%] z-30 w-[46%] rotate-1`}>
+              <video
+                autoPlay
+                playsInline
+                muted
+                loop
+                aria-label="Pioneer's arms being teleoperated in simulation to put blocks in a drawer"
+                className="aspect-square w-full object-cover"
+              >
+                <source src="/imgs/projects/humanoid/teleop_drawer_stow.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div className={`${COLLAGE_ITEM} right-0 top-[67%] z-40 w-[62%] -rotate-2`}>
+              <Image alt="Pioneer's arms folding a pair of pants in simulation, from two camera angles" src={clothFoldingImg} sizes="(min-width: 1024px) 400px, 62vw" />
+            </div>
           </div>
         </div>
       </div>
