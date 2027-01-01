@@ -33,6 +33,7 @@ import ianVanDenSteen from "../public/imgs/headshots/pioneer/ian-van-den-steen.j
 import isabellaPhan from "../public/imgs/headshots/pioneer/isabella-phan.jpg";
 import matthewLee from "../public/imgs/headshots/pioneer/matthew-lee.jpg";
 import rayanShakeel from "../public/imgs/headshots/pioneer/rayan-shakeel.jpg";
+import luotongShi from "../public/imgs/headshots/pioneer/luotong-shi.jpg";
 import reneeXu from "../public/imgs/headshots/pioneer/renee-xu.jpg";
 import julieYang from "../public/imgs/headshots/pioneer/julie-yang.jpg";
 import shivamKhatri from "../public/imgs/headshots/pioneer/shivam-khatri.jpg";
@@ -41,10 +42,12 @@ import lucasLee from "../public/imgs/headshots/pioneer/lucas-lee.jpg";
 import farhaanKhan from "../public/imgs/headshots/pioneer/farhaan-khan.jpg";
 import lawrenceZou from "../public/imgs/headshots/pioneer/lawrence-zou.jpg";
 import danielZhang from "../public/imgs/headshots/pioneer/daniel-zhang.jpg";
+import nickolasBarandich from "../public/imgs/headshots/pioneer/nickolas-barandich.jpg";
 import abbasSyed from "../public/imgs/headshots/pioneer/abbas-syed.jpg";
 import maxYuan from "../public/imgs/headshots/pioneer/max-yuan.jpg";
 import aydanLing from "../public/imgs/headshots/pioneer/aydan-ling.jpg";
 import seanYang from "../public/imgs/headshots/pioneer/sean-yang.jpg";
+import matthewLongYang from "../public/imgs/headshots/pioneer/matthew-long-yang.jpg";
 import alexLewandowski from "../public/imgs/headshots/pioneer/alex-lewandowski.jpg";
 import andreHoe from "../public/imgs/headshots/pioneer/andre-hoe.jpg";
 import nicoRotella from "../public/imgs/headshots/pioneer/nico-rotella.jpg";
@@ -112,6 +115,7 @@ const F26_SUBTEAMS: TeamTerm["subteams"] =
                 member("Isabella", "Phan", "Electrical", isabellaPhan, "isabellaphan291206"),
                 member("Matthew", "Lee", "Electrical", matthewLee, "jamesmatthewlee"),
                 member("Rayan", "Shakeel", "Electrical", rayanShakeel, "rayan-shak"),
+                member("Luotong", "Shi", "Electrical", luotongShi, "luotongshi"),
             ],
         },
         {
@@ -131,6 +135,7 @@ const F26_SUBTEAMS: TeamTerm["subteams"] =
                 member("Farhaan", "Khan", "ML Senior Engineer", farhaanKhan, "farhaan-k"),
                 member("Lawrence", "Zou", "ML + Sim", lawrenceZou, "lawrence-zou8"),
                 member("Daniel", "Zhang", "Locomotion RL", danielZhang, "yuxu-z"),
+                member("Nickolas", "Barandich", "Locomotion RL", nickolasBarandich, "nickolas-barandich"),
                 member("Abbas", "Syed", "Perception + ML", abbasSyed, "zabbassyed"),
                 member("Emily", "Jing", "ML", emilyJing, "emily-jing"),
                 member("Max", "Yuan", "ML", maxYuan, "max-yuan-a0b34b36b"),
@@ -142,6 +147,7 @@ const F26_SUBTEAMS: TeamTerm["subteams"] =
             name: "Perception",
             members: [
                 member("Sean", "Yang", "Perception + ML", seanYang, "syang07"),
+                member("Matthew Long", "Yang", "Perception", matthewLongYang, "matthew-long-yang"),
                 member("Alex", "Lewandowski", "Perception", alexLewandowski, "alex-lewandowski"),
                 member("Andre", "Hoe", "Perception", andreHoe, "andre-hoe-264125396"),
                 member("Nico", "Rotella", "Perception", nicoRotella, "nico-rotella"),
