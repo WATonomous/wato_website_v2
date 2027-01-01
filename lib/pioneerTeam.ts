@@ -128,7 +128,7 @@ const F26_SUBTEAMS: TeamTerm["subteams"] =
             name: "Machine Learning & Simulation",
             members: [
                 member("Rijul", "Chaddha", "ML Senior Engineer", rijulChaddha, "rijulchaddha"),
-                member("Farhaan", "Khan", "ML Senior Member", farhaanKhan, "farhaan-k"),
+                member("Farhaan", "Khan", "ML Senior Engineer", farhaanKhan, "farhaan-k"),
                 member("Lawrence", "Zou", "ML + Sim", lawrenceZou, "lawrence-zou8"),
                 member("Daniel", "Zhang", "Locomotion RL", danielZhang, "yuxu-z"),
                 member("Abbas", "Syed", "Perception + ML", abbasSyed, "zabbassyed"),
