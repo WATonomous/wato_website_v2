@@ -9,6 +9,10 @@ import { SponsorCardProps } from "../../components/Sponsor/SponsorCard";
 import { PIONEER_TERMS } from "../../lib/pioneerTeam";
 
 import heroImg from "../../public/imgs/projects/humanoid/humanoid_hero.jpg";
+import fullBodyImg from "../../public/imgs/projects/humanoid/pioneer_full_body.jpg";
+import vrTeleopImg from "../../public/imgs/projects/humanoid/team_vr_teleop.jpg";
+import armAssemblyImg from "../../public/imgs/projects/humanoid/team_arm_assembly.jpg";
+import benchTestingImg from "../../public/imgs/projects/humanoid/team_bench_testing.jpg";
 import imgpane02 from "../../public/imgs/projects/humanoid/leg_cad.png";
 import imgpane03 from "../../public/imgs/projects/humanoid/hand_22dof.jpg";
 import imgpane04 from "../../public/imgs/projects/humanoid/dual_arm_bench.jpg";
@@ -29,6 +33,12 @@ const DOCS_LINK = "https://watonomous.github.io/humanoid-docs/index.html";
 const PROGRESS_TITLE = "Progress in Motion";
 const PROGRESS_SUBTITLE = "Build Highlights, Straight from the Lab";
 const PROGRESS_CONTENT = `A look at the platform coming together: hardware bring-up, actuator testing, and the humanoid taking shape one iteration at a time.`;
+
+const PROGRESS_PHOTOS = [
+  { src: vrTeleopImg, alt: "Team member wearing a VR headset and using a laptop beside Pioneer's upper body" },
+  { src: armAssemblyImg, alt: "Two team members assembling one of Pioneer's arms" },
+  { src: benchTestingImg, alt: "Team members working around the dual-arm test stand" },
+];
 
 const PANE1_TITLE = "Toward End-to-End Autonomy";
 const PANE1_SUBTITLE = "Isaac Lab Simulation, Real-World Demonstrations";
@@ -97,13 +107,36 @@ const Humanoid = () => {
               {PROGRESS_SUBTITLE}
             </div>
             <p className="mb-8 max-w-3xl text-sm lg:text-base">{PROGRESS_CONTENT}</p>
-            <video
-              controls
-              playsInline
-              className="w-full max-w-4xl rounded-md"
-            >
-              <source src="/imgs/projects/humanoid/humanoid_progress.mp4" type="video/mp4" />
-            </video>
+            <div className="grid w-full max-w-6xl grid-cols-2 gap-3 lg:grid-cols-3 lg:gap-4">
+              <div className="relative col-span-2 aspect-[3/4] lg:col-span-1 lg:row-span-2 lg:aspect-auto">
+                <Image
+                  alt="Pioneer's full body, front view, in the workshop"
+                  src={fullBodyImg}
+                  fill
+                  sizes="(min-width: 1024px) 400px, 100vw"
+                  className="rounded-md object-cover"
+                />
+              </div>
+              <video
+                controls
+                autoPlay
+                playsInline
+                muted
+                loop
+                className="aspect-[4/3] w-full rounded-md object-cover"
+              >
+                <source src="/imgs/projects/humanoid/humanoid_progress.mp4" type="video/mp4" />
+              </video>
+              {PROGRESS_PHOTOS.map(({ src, alt }) => (
+                <Image
+                  key={alt}
+                  alt={alt}
+                  src={src}
+                  sizes="(min-width: 1024px) 400px, 50vw"
+                  className="aspect-[4/3] w-full rounded-md object-cover"
+                />
+              ))}
+            </div>
           </div>
         </div>
 
