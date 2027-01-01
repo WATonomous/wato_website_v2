@@ -17,7 +17,9 @@ import legCadImg from "../../public/imgs/projects/humanoid/leg_cad_full.png";
 import legFloorImg from "../../public/imgs/projects/humanoid/leg_floor_layout.jpg";
 import legAssemblyImg from "../../public/imgs/projects/humanoid/leg_torso_assembly.jpg";
 import imgpane03 from "../../public/imgs/projects/humanoid/hand_22dof.jpg";
-import imgpane04 from "../../public/imgs/projects/humanoid/dual_arm_bench.jpg";
+import teamArmImg from "../../public/imgs/projects/humanoid/team_arm_handoff.jpg";
+import umiGripperImg from "../../public/imgs/projects/humanoid/umi_gripper.jpg";
+import clothFoldingImg from "../../public/imgs/projects/humanoid/cloth_folding_sim.jpg";
 import imgpane05 from "../../public/imgs/projects/humanoid/hand_22dof_2.jpg";
 import handImg03 from "../../public/imgs/projects/humanoid/hand_22dof_3.jpg";
 import handImg04 from "../../public/imgs/projects/humanoid/hand_22dof_4.jpg";
@@ -72,7 +74,7 @@ const PANE6_CONTENT = `Every joint is designed and built in-house. Each 6 DOF le
 
 const PANE4_TITLE = "Learning to Manipulate";
 const PANE4_SUBTITLE = "From Demonstrations to Policies";
-const PANE4_CONTENT = `We collect human demonstrations using a Quest headset over VR teleoperation: wrist and hand-tracking data streams over WebXR to a ROS 2 bridge, driving a per-arm differential IK controller in Isaac Sim (and on hardware, gated behind an e-stop). Those demonstrations feed imitation learning, and we're building toward end-to-end pixel-to-action control by pairing them with VLA fine-tuning and distillation into deployable policies.`;
+const PANE4_CONTENT = `We teleoperate Pioneer's arms with Meta Quest controllers, both in simulation (MuJoCo and Isaac Sim) and on the real hardware. The headset tracks each controller, and an inverse kinematics solver drives the arms to follow within joint and speed limits. Each recorded take becomes a training episode with joint positions, gripper state, and three camera views, while a handheld UMI gripper lets us collect demonstrations without the robot at all. Through imitation learning, demonstrations train Pioneer-1, our own 256M-parameter policy that turns camera images, joint state, and a plain-language instruction into arm motion. Trained on synthetic demos, it put the object named in the prompt into a bowl in 70% of trials on table layouts it had never seen, and the same architecture is now learning to fold clothes in simulation.`;
 
 const RL_VIDEO_TITLE = "In-Hand Manipulation, Learned with RL";
 const RL_VIDEO_SUBTITLE = "PPO Policy, Cube Reorientation Task";
@@ -187,14 +189,34 @@ const Humanoid = () => {
         </div>
       </div>
 
-      <ContentPane
-        title={PANE4_TITLE}
-        subtitle={PANE4_SUBTITLE}
-        img={imgpane04}
-        leftOriented={false}
-      >
-        {PANE4_CONTENT}
-      </ContentPane>
+      <div className="relative flex flex-col items-center bg-black bg-opacity-90 py-32 lg:bg-opacity-80">
+        <div className="relative z-10 flex w-full max-w-[95rem] flex-col gap-x-16 px-8 md:px-16 lg:w-[85vw] lg:flex-row-reverse lg:px-0">
+          <div className="flex flex-col justify-center text-white max-lg:items-center lg:w-[51%]">
+            <div className="text-3xl font-black max-lg:text-center lg:text-4xl">
+              {PANE4_TITLE}&nbsp;<span className="text-wato-teal">{"//"}</span>
+            </div>
+            <div className="text-base italic text-wato-teal max-lg:text-center lg:mb-6 lg:mt-2 lg:text-lg">
+              {PANE4_SUBTITLE}
+            </div>
+            <div className="max-lg:py-8 max-lg:text-sm">{PANE4_CONTENT}</div>
+          </div>
+          <div className="grid w-4/5 grid-cols-2 gap-4 self-center lg:w-[45%]">
+            <Image alt="Three team members holding one of Pioneer's arms" src={teamArmImg} className="col-span-2 w-full rounded-md" />
+            <Image alt="Handheld UMI gripper with a Quest controller mounted on it" src={umiGripperImg} className="aspect-square w-full rounded-md object-cover" />
+            <video
+              autoPlay
+              playsInline
+              muted
+              loop
+              aria-label="Pioneer's arms being teleoperated in simulation to put blocks in a drawer"
+              className="aspect-square w-full rounded-md object-cover"
+            >
+              <source src="/imgs/projects/humanoid/teleop_drawer_stow.mp4" type="video/mp4" />
+            </video>
+            <Image alt="Pioneer's arms folding a pair of pants in simulation, from two camera angles" src={clothFoldingImg} className="col-span-2 w-full rounded-md" />
+          </div>
+        </div>
+      </div>
 
       <div className="relative flex flex-col items-center bg-black bg-opacity-90 py-32 lg:bg-opacity-80">
         <div className="relative z-10 flex w-full max-w-[95rem] flex-col items-center px-8 text-center text-white md:px-16 lg:w-[85vw] lg:px-0">
