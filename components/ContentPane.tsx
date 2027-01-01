@@ -1,16 +1,23 @@
 import Image, { StaticImageData } from "next/image";
-interface ContentPaneProps {
+interface ContentPaneBaseProps {
     leftOriented: boolean;
-    img: StaticImageData;
     title: string;
     subtitle: string;
     children: React.ReactNode | any;
     imgClassName?: string;
 }
 
+// A pane shows either an image or a muted, looping video.
+type ContentPaneProps = ContentPaneBaseProps &
+    (
+        | { img: StaticImageData; video?: undefined }
+        | { video: string; img?: undefined }
+    );
+
 const ContentPane = ({
     leftOriented,
     img,
+    video,
     title,
     subtitle,
     children,
@@ -40,11 +47,25 @@ const ContentPane = ({
             <div
                 className={`flex w-4/5 justify-center self-center lg:w-[45%]`}
             >
-                <Image
-                    alt="image"
-                    src={img}
-                    className={`rounded-md ${imgClassName ?? ""}`}
-                />
+                {video ? (
+                    <video
+                        autoPlay
+                        playsInline
+                        muted
+                        loop
+                        className={`w-full rounded-md ${imgClassName}`}
+                    >
+                        <source src={video} type="video/mp4" />
+                    </video>
+                ) : (
+                    img && (
+                        <Image
+                            alt="image"
+                            src={img}
+                            className={`rounded-md ${imgClassName}`}
+                        />
+                    )
+                )}
             </div>
             </div>
         </div>

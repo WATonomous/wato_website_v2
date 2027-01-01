@@ -9,7 +9,6 @@ import { SponsorCardProps } from "../../components/Sponsor/SponsorCard";
 import { PIONEER_TERMS } from "../../lib/pioneerTeam";
 
 import heroImg from "../../public/imgs/projects/humanoid/humanoid_hero.jpg";
-import imgpane01 from "../../public/imgs/projects/humanoid/dual_arm_hero.png";
 import imgpane02 from "../../public/imgs/projects/humanoid/leg_cad.png";
 import imgpane03 from "../../public/imgs/projects/humanoid/hand_22dof.jpg";
 import imgpane04 from "../../public/imgs/projects/humanoid/dual_arm_bench.jpg";
@@ -111,7 +110,7 @@ const Humanoid = () => {
         <ContentPane
           title={PANE1_TITLE}
           subtitle={PANE1_SUBTITLE}
-          img={imgpane01}
+          video="/imgs/projects/humanoid/pioneer_sneak_peek.mp4"
           leftOriented={true}
         >
           {PANE1_CONTENT}
