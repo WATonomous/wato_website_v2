@@ -13,13 +13,12 @@ import fullBodyImg from "../../public/imgs/projects/humanoid/pioneer_full_body.j
 import vrTeleopImg from "../../public/imgs/projects/humanoid/team_vr_teleop.jpg";
 import armAssemblyImg from "../../public/imgs/projects/humanoid/team_arm_assembly.jpg";
 import benchTestingImg from "../../public/imgs/projects/humanoid/team_bench_testing.jpg";
-import imgpane02 from "../../public/imgs/projects/humanoid/leg_cad.png";
+import legCadImg from "../../public/imgs/projects/humanoid/leg_cad_full.png";
+import legFloorImg from "../../public/imgs/projects/humanoid/leg_floor_layout.jpg";
+import legAssemblyImg from "../../public/imgs/projects/humanoid/leg_torso_assembly.jpg";
 import imgpane03 from "../../public/imgs/projects/humanoid/hand_22dof.jpg";
 import imgpane04 from "../../public/imgs/projects/humanoid/dual_arm_bench.jpg";
 import imgpane05 from "../../public/imgs/projects/humanoid/hand_22dof_2.jpg";
-import imgpane06 from "../../public/imgs/projects/humanoid/leg_cad_2.png";
-import imgpane07 from "../../public/imgs/projects/humanoid/leg_cad_3.png";
-import imgpane08 from "../../public/imgs/projects/humanoid/leg_cad_4.png";
 import handImg03 from "../../public/imgs/projects/humanoid/hand_22dof_3.jpg";
 import handImg04 from "../../public/imgs/projects/humanoid/hand_22dof_4.jpg";
 
@@ -181,10 +180,9 @@ const Humanoid = () => {
             <div className="max-lg:py-8 max-lg:text-sm">{PANE6_CONTENT}</div>
           </div>
           <div className="grid w-4/5 grid-cols-2 gap-4 self-center lg:w-[45%]">
-            <Image alt="Humanoid leg CAD render, silver finish" src={imgpane02} className="rounded-md" />
-            <Image alt="Humanoid leg CAD render, black finish" src={imgpane06} className="rounded-md" />
-            <Image alt="Humanoid leg CAD render, wireframe view" src={imgpane07} className="rounded-md" />
-            <Image alt="Humanoid leg CAD render, line art view" src={imgpane08} className="rounded-md" />
+            <Image alt="CAD render of Pioneer's hips and legs" src={legCadImg} className="aspect-[3/4] w-full rounded-md bg-white object-contain" />
+            <Image alt="Pioneer laid out on the lab floor during assembly" src={legFloorImg} className="aspect-[3/4] w-full rounded-md object-cover" />
+            <Image alt="Team member assembling Pioneer's torso, with the legs attached" src={legAssemblyImg} className="col-span-2 w-full rounded-md" />
           </div>
         </div>
       </div>
